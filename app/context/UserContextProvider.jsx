@@ -11,4 +11,5 @@ const UserContextProvider = () =>{
 
 }
 
-export default UserContextProvider;
+export default UserCon
+textProvider;
